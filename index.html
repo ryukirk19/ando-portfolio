@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kirk Andrew R. Ando — web developer and BSIT student from Valencia City, Bukidnon. Portfolio of web systems, client projects, and programming work in PHP, Python, Java, C#, and SQL.">
+    <meta name="author" content="Kirk Andrew R. Ando">
+    <meta name="theme-color" content="#070b14">
+    <title>Ando-portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Kirk Andrew R. Ando",
+        "jobTitle": "Web Developer",
+        "email": "mailto:Kirkandrew@Gmail.com",
+        "telephone": "+63-910-264-4699",
+        "address": { "@type": "PostalAddress", "addressLocality": "Valencia City", "addressRegion": "Bukidnon", "addressCountry": "PH" },
+        "knowsAbout": ["HTML5", "CSS3", "JavaScript", "PHP", "Python", "Java", "C#", "SQL", "SQLite", "Responsive web design"]
+    }
+    </script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+        <div class="preloader-mark">KA<span>.</span></div>
+        <div class="preloader-bar"><span id="preloaderBar"></span></div>
+        <p>Loading portfolio…</p>
+    </div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+<!-- Custom cursor (desktop only) -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- Header -->
+<header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Kirk Andrew Ando — home">
+            <span class="brand-mark">KA<span>.</span></span>
+            <span class="brand-text">kirk.ando<span class="brand-accent">()</span></span>
+        </a>
+
+        <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+            <a class="nav-link active" href="#home">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#skills">Skills</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#journey">Journey</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+                <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+                <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6 6.3 6.3M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
+            </button>
+            <a class="btn btn-sm btn-primary header-cta" href="#contact">Hire me</a>
+            <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="orb orb-1" aria-hidden="true"></div>
+        <div class="orb orb-2" aria-hidden="true"></div>
+
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <span class="badge reveal">
+                    <span class="badge-dot"></span> Open to internships &amp; freelance
+                </span>
+
+                <h1 class="hero-title reveal">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    Kirk Andrew Ando
+                    <span class="hero-underline" aria-hidden="true"></span>
+                </h1>
+
+                <p class="hero-role reveal">
+                    <span class="mono">&lt;role&gt;</span>
+                    <span id="typewriter" class="typewriter"></span><span class="caret" aria-hidden="true"></span>
+                    <span class="mono">&lt;/role&gt;</span>
+                </p>
+
+                <p class="hero-desc reveal">
+                    Web developer and BSIT student from Valencia City, Bukidnon. I build
+                    working websites and web systems &mdash; from a live school records
+                    platform in PHP &amp; SQLite to responsive interfaces in HTML, CSS &amp; JS.
+                </p>
+
+                <div class="hero-actions reveal">
+                    <a class="btn btn-primary" href="#projects">
+                        View my work
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </a>
+                    <a class="btn btn-ghost" href="#contact">Let's talk</a>
+                </div>
+
+                <div class="hero-stats reveal">
+                    <div class="hero-stat">
+                        <strong data-counter="8">0</strong>
+                        <span>Projects built</span>
+                    </div>
+                    <div class="hero-stat">
+                        <strong data-counter="1">0</strong>
+                        <span>Client deployment</span>
+                    </div>
+                    <div class="hero-stat">
+                        <strong data-counter="6">0</strong>
+                        <span>Languages used</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="dev-card" id="devCard">
+                    <div class="dev-card-top">
+                        <span class="avatar-ring">
+                            <span class="avatar avatar-photo"><img src="assets/avatar.jpg" alt="Kirk Andrew Ando"></span>
+                        </span>
+                        <div class="dev-meta">
+                            <strong>Kirk Andrew R. Ando</strong>
+                            <span>BSIT • 2nd Year</span>
+                        </div>
+                        <span class="status-pill"><span></span> Online</span>
+                    </div>
+
+                    <div class="code-window" aria-hidden="true">
+                        <div class="window-bar">
+                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            <span class="window-title">ando.py</span>
+                        </div>
+                        <pre class="code"><code><span class="c-key">class</span> <span class="c-cls">Developer</span>:
+    name = <span class="c-str">"Kirk Andrew Ando"</span>
+    stack = [
+        <span class="c-str">"HTML/CSS/JS"</span>, <span class="c-str">"PHP"</span>, <span class="c-str">"SQL"</span>,
+        <span class="c-str">"Python"</span>, <span class="c-str">"Java"</span>, <span class="c-str">"C#"</span>,
+    ]
+    focus = [<span class="c-str">"web development"</span>, <span class="c-str">"clean UI"</span>]
+
+    <span class="c-key">def</span> <span class="c-fn">build</span>(self, idea):
+        <span class="c-key">return</span> self.ship(idea) + <span class="c-num">1</span>  <span class="c-com"># one more live site</span></code></pre>
+                    </div>
+
+                    <div class="dev-card-footer">
+                        <span class="chip-mini"><i></i> PHP · SQLite pilot</span>
+                        <span class="chip-mini"><i></i> HTML · CSS · JS</span>
+                    </div>
+                </div>
+
+                <div class="float-chip chip-a" aria-hidden="true">🐍 Python</div>
+                <div class="float-chip chip-b" aria-hidden="true">🌐 Web</div>
+                <div class="float-chip chip-c" aria-hidden="true">🐘 PHP</div>
+            </div>
+        </div>
+
+        <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+            <span class="mouse"></span>
+            <span>scroll</span>
+        </a>
+    </section>
+
+    <!-- tech marquee -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>JavaScript</span><i>✦</i><span>PHP</span><i>✦</i><span>Python</span><i>✦</i><span>Java</span><i>✦</i><span>C#</span><i>✦</i><span>SQL</span><i>✦</i><span>SQLite</span><i>✦</i><span>Flask</span><i>✦</i><span>Kivy</span><i>✦</i><span>Git</span><i>✦</i><span>Docker</span><i>✦</i><span>Responsive UI</span><i>✦</i>
+            <span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>JavaScript</span><i>✦</i><span>PHP</span><i>✦</i><span>Python</span><i>✦</i><span>Java</span><i>✦</i><span>C#</span><i>✦</i><span>SQL</span><i>✦</i><span>SQLite</span><i>✦</i><span>Flask</span><i>✦</i><span>Kivy</span><i>✦</i><span>Git</span><i>✦</i><span>Docker</span><i>✦</i><span>Responsive UI</span><i>✦</i>
+        </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">01 — About</span>
+                <h2>Student by day, <span class="grad-text">builder every day</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-visual reveal">
+                    <div class="portrait-card">
+                        <div class="portrait">
+                            <img src="assets/profile.jpg" alt="Kirk Andrew Ando in a suit and tie">
+                        </div>
+                        <div class="portrait-ring" aria-hidden="true"></div>
+                        <div class="portrait-tag">
+                            <span class="pulse-dot"></span> Based in Valencia City, Bukidnon
+                        </div>
+                    </div>
+                    <div class="about-mini-cards">
+                        <div class="mini-card"><strong>BSIT</strong><span>Information Technology</span></div>
+                        <div class="mini-card"><strong>2026</strong><span>Registrar pilot live</span></div>
+                    </div>
+                </div>
+
+                <div class="about-copy reveal">
+                    <p class="lead">
+                        I'm Kirk — an IT student who likes the part where the code actually works
+                        for someone. Most of what I know comes from graded coursework that I pushed
+                        past the minimum: real tests, real edge cases, real users.
+                    </p>
+                    <p>
+                        My biggest project is a <strong>registrar records system</strong> I built and run
+                        for Valencia National High School — PHP 8 and SQLite, document archives,
+                        certificates, reports, and an audit trail. I focus on <strong>web development</strong>,
+                        and I finished the full programming sequence — Computer Programming 1, 2, and 3,
+                        from basics to object-oriented programming — working in
+                        <strong>Python, Java, C#, and SQL</strong>.
+                    </p>
+                    <p>
+                        I use AI tools for ideas, quick drafts, and study aids, but the logic and
+                        the code I ship are my own. I care about clean layouts, honest pricing
+                        labels, readable code, and interfaces that explain themselves. Outside the
+                        editor I'm usually building HTML/CSS/JS experiments or studying for the next
+                        lab defense.
+                    </p>
+
+                    <ul class="fact-list">
+                        <li><span>Location</span><strong>Valencia City, Bukidnon, PH</strong></li>
+                        <li><span>Degree</span><strong>BS Information Technology</strong></li>
+                        <li><span>Focus</span><strong>Web development · Python, Java, C# · SQL</strong></li>
+                        <li><span>Email</span><strong><a href="mailto:Kirkandrew@Gmail.com">Kirkandrew@Gmail.com</a></strong></li>
+                    </ul>
+
+                    <a class="btn btn-ghost btn-arrow" href="#contact">
+                        Work with me
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="terminal reveal" id="terminal">
+                <div class="terminal-bar">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="terminal-title">visitor@ando-portfolio</span>
+                    <span class="terminal-live"><span></span> interactive</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-output" id="terminalOutput" role="log" aria-live="polite">
+                        <p>Welcome — this console is live. Type <code>help</code> to see what it can do.</p>
+                    </div>
+                    <form class="terminal-input-row" id="terminalForm">
+                        <label class="terminal-prompt" for="terminalInput">visitor@portfolio:~$</label>
+                        <input id="terminalInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command" placeholder="help">
+                    </form>
+                    <div class="terminal-suggest">
+                        <span>Try</span>
+                        <button type="button" data-cmd="help">help</button>
+                        <button type="button" data-cmd="whoami">whoami</button>
+                        <button type="button" data-cmd="projects">projects</button>
+                        <button type="button" data-cmd="theme">theme</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">02 — Skills</span>
+                <h2>A toolbox that keeps <span class="grad-text">growing</span></h2>
+                <p class="section-sub">What I use for coursework, client work, and side projects.</p>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card glass reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon">🎨</span>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill" data-skill="90"><div class="skill-row"><span>HTML5 &amp; semantic markup</span><em>90%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="85"><div class="skill-row"><span>CSS3, responsive layout</span><em>85%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="72"><div class="skill-row"><span>JavaScript (ES6+)</span><em>72%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="68"><div class="skill-row"><span>UI/UX fundamentals</span><em>68%</em></div><div class="bar"><span></span></div></div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon">⚙️</span>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill" data-skill="84"><div class="skill-row"><span>Python</span><em>84%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="80"><div class="skill-row"><span>PHP 8</span><em>80%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="68"><div class="skill-row"><span>Java (intermediate)</span><em>68%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="62"><div class="skill-row"><span>C# (intermediate)</span><em>62%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="78"><div class="skill-row"><span>SQL &amp; SQLite</span><em>78%</em></div><div class="bar"><span></span></div></div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon">🏗️</span>
+                        <h3>Programming &amp; OOP</h3>
+                    </div>
+                    <div class="skill" data-skill="80"><div class="skill-row"><span>Object-oriented programming (CP 1–3)</span><em>80%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="78"><div class="skill-row"><span>Data structures (coursework)</span><em>78%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="75"><div class="skill-row"><span>Problem decomposition</span><em>75%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="65"><div class="skill-row"><span>Testing &amp; edge cases</span><em>65%</em></div><div class="bar"><span></span></div></div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon">🧰</span>
+                        <h3>Tools &amp; workflow</h3>
+                    </div>
+                    <div class="skill" data-skill="78"><div class="skill-row"><span>Git &amp; GitHub</span><em>78%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="76"><div class="skill-row"><span>VS Code · PyCharm</span><em>76%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="70"><div class="skill-row"><span>Flask webhooks</span><em>70%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="58"><div class="skill-row"><span>Docker basics</span><em>58%</em></div><div class="bar"><span></span></div></div>
+                    <div class="skill" data-skill="72"><div class="skill-row"><span>Technical documentation</span><em>72%</em></div><div class="bar"><span></span></div></div>
+                </article>
+            </div>
+
+            <div class="learning-strip reveal">
+                <span class="learning-label">Currently learning</span>
+                <span class="chip">Advanced JavaScript</span>
+                <span class="chip">REST APIs</span>
+                <span class="chip">Database design</span>
+                <span class="chip">Java &amp; C# practice</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">03 — Projects</span>
+                <h2>Things I've <span class="grad-text">shipped</span></h2>
+                <p class="section-sub">Client work, graded projects, and experiments — every card opens the full story.</p>
+            </div>
+
+            <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+                <button class="filter-btn" data-filter="python" role="tab" aria-selected="false">Python</button>
+                <button class="filter-btn" data-filter="dsa" role="tab" aria-selected="false">Data Structures</button>
+                <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Bots</button>
+            </div>
+
+            <div class="project-grid" id="projectGrid">
+
+                <article class="project-card featured reveal" data-category="web" data-project="registrar" tabindex="0">
+                    <div class="project-cover cover-registrar">
+                        <div class="mock-app" aria-hidden="true">
+                            <div class="mock-side">
+                                <span class="mock-logo"></span>
+                                <span class="mock-nav active"></span>
+                                <span class="mock-nav"></span>
+                                <span class="mock-nav"></span>
+                                <span class="mock-nav"></span>
+                            </div>
+                            <div class="mock-main">
+                                <div class="mock-stats">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="mock-table">
+                                    <div class="mock-row head"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                    <div class="mock-row"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="cover-badge">Client pilot</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>PHP 8</span><span>SQLite</span><span>Docker</span></div>
+                        <h3>Valencia NHS Registrar System</h3>
+                        <p>A complete records platform for a real school: student files, document cabinets, certificates, follow-ups, reports, and an audit trail — running on a live client pilot.</p>
+                        <div class="project-meta-inline">
+                            <span><em>Role</em> Solo developer</span>
+                            <span><em>Status</em> Live client pilot</span>
+                        </div>
+                        <button class="project-link" data-open="registrar">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="web" data-project="omni" tabindex="0">
+                    <div class="project-cover cover-omni">
+                        <img src="assets/omni-cover.jpg" alt="Samsung Galaxy S series phones from the OmniMobilePH storefront" loading="lazy">
+                        <div class="browser-frame" aria-hidden="true">
+                            <div class="browser-bar"><span></span><span></span><span></span><em>omnimobileph</em></div>
+                        </div>
+                        <span class="cover-badge">Lab project</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+                        <h3>OmniMobilePH Storefront</h3>
+                        <p>Multi-brand smartphone retail site for Web Systems &amp; Technology: five pages, 121 models across six tiers, spec comparison, and a navy-and-cyan identity.</p>
+                        <button class="project-link" data-open="omni">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="dsa" data-project="adventure" tabindex="0">
+                    <div class="project-cover cover-dsa">
+                        <div class="sprite-board" aria-hidden="true">
+                            <img src="assets/dsa/start.png" alt="">
+                            <img src="assets/dsa/floor.png" alt="">
+                            <img src="assets/dsa/artifact.png" alt="">
+                            <img src="assets/dsa/floor.png" alt="">
+                            <span class="sprite-enemy" aria-hidden="true"></span>
+                            <img src="assets/dsa/floor.png" alt="">
+                            <span class="sprite-exit" aria-hidden="true"></span>
+                            <img src="assets/dsa/wall.png" alt="">
+                            <span class="sprite-sheet" aria-hidden="true"></span>
+                            <img src="assets/dsa/floor.png" alt="">
+                        </div>
+                        <span class="cover-badge">DSA group project</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>Python</span><span>BFS · DFS</span><span>Dijkstra</span></div>
+                        <h3>Adventure Workbench</h3>
+                        <p>A game-style DSA workbench where my controller plans routes across generated terrain — collecting artifacts, dodging penalties, and beating 34 levels.</p>
+                        <button class="project-link" data-open="adventure">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="dsa" data-project="archive" tabindex="0">
+                    <div class="project-cover cover-archive">
+                        <div class="binary-strip" aria-hidden="true">
+                            <span>3</span><span>8</span><span>12</span><span class="hot">17</span><span>21</span><span>26</span><span>34</span><span>41</span>
+                        </div>
+                        <div class="scan-line" aria-hidden="true"></div>
+                        <span class="cover-badge">CS lab</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>Python</span><span>Binary search</span><span>Recursion</span></div>
+                        <h3>Archive Range Locator</h3>
+                        <p>Module 5 lab: find every record inside a query range using divide-and-conquer and binary search, with a full test suite for empty, negative, and extreme inputs.</p>
+                        <button class="project-link" data-open="archive">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="dsa" data-project="merge" tabindex="0">
+                    <div class="project-cover cover-merge">
+                        <div class="merge-bars" aria-hidden="true">
+                            <span style="--h:38%"></span><span style="--h:72%"></span><span style="--h:52%"></span><span style="--h:90%"></span><span style="--h:64%"></span><span style="--h:44%"></span><span style="--h:80%"></span><span style="--h:58%"></span>
+                        </div>
+                        <span class="cover-badge">CS lab</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>Python</span><span>Merge sort</span><span>Stability</span></div>
+                        <h3>Stable Incident Merge</h3>
+                        <p>Lab project sorting incident reports by priority and time while preserving tie order — a stable merge sort verified by 12 hand-built test cases.</p>
+                        <button class="project-link" data-open="merge">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="ai" data-project="bot" tabindex="0">
+                    <div class="project-cover cover-bot">
+                        <div class="chat-mock" aria-hidden="true">
+                            <div class="bubble bubble-in">Hello! How can I help?</div>
+                            <div class="bubble bubble-out">What are your store hours?</div>
+                            <div class="bubble bubble-in">We're open 8 AM – 9 PM daily.</div>
+                        </div>
+                        <span class="cover-badge">Experiment</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>Python</span><span>Flask</span><span>Graph API</span></div>
+                        <h3>Messenger Auto-Reply Bot</h3>
+                        <p>A Flask webhook that completes Meta's verification handshake and replies to page messages through the Facebook Messenger Graph API.</p>
+                        <button class="project-link" data-open="bot">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="python" data-project="quake" tabindex="0">
+                    <div class="project-cover cover-quake">
+                        <div class="phone-mock" aria-hidden="true">
+                            <span class="quake-mag">5.2</span>
+                            <span class="quake-label">magnitude</span>
+                            <div class="waveform">
+                                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                            </div>
+                        </div>
+                        <span class="cover-badge">Mobile app</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>Python</span><span>Kivy</span><span>SQLite</span></div>
+                        <h3>Earthquake Detector App</h3>
+                        <p>A Kivy-based mobile app that pulls live seismic data, plots events on a map screen, and keeps a searchable history in a local SQLite database.</p>
+                        <button class="project-link" data-open="quake">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="ai" data-project="ai" tabindex="0">
+                    <div class="project-cover cover-ai">
+                        <div class="ai-orb" aria-hidden="true"></div>
+                        <div class="ai-prompt" aria-hidden="true">
+                            <span class="mono">prompt&gt;</span> explain recursion like I'm 5_
+                        </div>
+                        <span class="cover-badge">Experiment</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags"><span>Python</span><span>Gemini API</span><span>OpenAI</span></div>
+                        <h3>Personal AI Scripts</h3>
+                        <p>Small CLI experiments wiring Gemini and ChatGPT APIs into everyday study helpers — summaries, quiz questions, and code explanations.</p>
+                        <button class="project-link" data-open="ai">
+                            Read case study
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section section-alt" id="journey">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">04 — Journey</span>
+                <h2>How the <span class="grad-text">skills were earned</span></h2>
+                <p class="section-sub">Coursework, client work, and the projects that tied them together.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">2026 · Client pilot</span>
+                        <h3>Valencia NHS Registrar System</h3>
+                        <p>Designed and deployed a records management platform for a real high school — and learned hosting, permissions, backups, and how demanding real users can be.</p>
+                        <div class="project-tags"><span>PHP</span><span>SQLite</span><span>InfinityFree</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">Web Systems &amp; Technology</span>
+                        <h3>OmniMobilePH, from proposal to storefront</h3>
+                        <p>Built a five-page retail site by hand: layout with floats, a spec comparison table, and a consistent navy/cyan design system. Graded on commit history and a live explain-any-line check.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive design</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">Computer Programming 1 · 2 · 3</span>
+                        <h3>From basics to object-oriented programming</h3>
+                        <p>Finished the full programming sequence: CP 1 for fundamentals, CP 2 for logic and methods, and CP 3 for OOP — classes, objects, inheritance, and encapsulation. Practiced in Python, Java, and C#, and turned the exercises into small tested programs like range locators and a bank simulator.</p>
+                        <div class="project-tags"><span>Python</span><span>Java</span><span>C#</span><span>OOP</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">Data Structures &amp; Algorithms</span>
+                        <h3>Adventure Workbench controller</h3>
+                        <p>Implemented character and entity models, terrain generation, and a route-planning controller using BFS, DFS, and Dijkstra — then defended the logic in panel Q&amp;A.</p>
+                        <div class="project-tags"><span>Python</span><span>Graph search</span><span>Scoring</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">Computer Architecture</span>
+                        <h3>An interactive review hub</h3>
+                        <p>Built a single-file HTML study tool with an exam bank, a page-replacement solver, and cache/memory interactives — because reading slides wasn't sticking.</p>
+                        <div class="project-tags"><span>HTML</span><span>JavaScript</span><span>Teaching</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">05 — Contact</span>
+                <h2>Have a project, a role, or a <span class="grad-text">question?</span></h2>
+                <p class="section-sub">I answer messages faster than I debug CSS. Usually.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <a class="contact-card glass" href="mailto:Kirkandrew@Gmail.com">
+                        <span class="contact-icon">✉️</span>
+                        <span><strong>Email</strong>Kirkandrew@Gmail.com</span>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                    </a>
+                    <a class="contact-card glass" href="tel:+639102644699">
+                        <span class="contact-icon">📱</span>
+                        <span><strong>Phone</strong>+63 910 264 4699</span>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                    </a>
+                    <div class="contact-card glass">
+                        <span class="contact-icon">📍</span>
+                        <span><strong>Location</strong>Valencia City, Bukidnon, Philippines</span>
+                    </div>
+
+                    <div class="socials">
+                        <a href="https://www.facebook.com/ryukirk18" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4.5h-3c-3 0-4.5 1.8-4.5 4.5V11H7v3.5h2.5V21H13v-6.5h3l.5-3.5H13V9.5c0-1 .4-1.5 1-1.5Z"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@ryu.kirky" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3c-1.6 0-3-.5-4-1.3V15a5.5 5.5 0 1 1-5.5-5.5c.3 0 .6 0 .9.1v3.1a2.5 2.5 0 1 0 1.6 2.3V3h3Z"/></svg>
+                        </a>
+                        <a href="https://t.me/ryukirkk" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-7-3 15-5.5-4L15 12l-6.5 3L4 12Z"/></svg>
+                        </a>
+                        <a href="mailto:Kirkandrew@Gmail.com" aria-label="Email">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass reveal" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="name">Your name</label>
+                            <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" autocomplete="name" required>
+                            <small class="field-error" data-error-for="name"></small>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                            <small class="field-error" data-error-for="email"></small>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Internship, project, or just to say hi" required>
+                        <small class="field-error" data-error-for="subject"></small>
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me what you have in mind…" required></textarea>
+                        <small class="field-error" data-error-for="message"></small>
+                    </div>
+                    <button class="btn btn-primary btn-block" type="submit">
+                        Send message
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-7-3 15-5.5-4L15 12l-6.5 3L4 12Z"/></svg>
+                    </button>
+                    <p class="form-note">No backend needed — this opens your email app with the message filled in.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+    <div class="container footer-top">
+        <div class="footer-brand">
+            <a class="brand" href="#home"><span class="brand-mark">KA<span>.</span></span></a>
+            <p>BSIT student building practical web and Python software from Valencia City, Bukidnon.</p>
+            <div class="socials small">
+                <a href="https://www.facebook.com/ryukirk18" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4.5h-3c-3 0-4.5 1.8-4.5 4.5V11H7v3.5h2.5V21H13v-6.5h3l.5-3.5H13V9.5c0-1 .4-1.5 1-1.5Z"/></svg></a>
+                <a href="https://www.tiktok.com/@ryu.kirky" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3c-1.6 0-3-.5-4-1.3V15a5.5 5.5 0 1 1-5.5-5.5c.3 0 .6 0 .9.1v3.1a2.5 2.5 0 1 0 1.6 2.3V3h3Z"/></svg></a>
+                <a href="https://t.me/ryukirkk" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-7-3 15-5.5-4L15 12l-6.5 3L4 12Z"/></svg></a>
+            </div>
+        </div>
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#journey">Journey</a>
+        </div>
+        <div class="footer-links">
+            <h4>Elsewhere</h4>
+            <a href="https://www.facebook.com/ryukirk18" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.tiktok.com/@ryu.kirky" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://t.me/ryukirkk" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a href="mailto:Kirkandrew@Gmail.com">Email</a>
+        </div>
+        <div class="footer-links">
+            <h4>Contact</h4>
+            <a href="tel:+639102644699">+63 910 264 4699</a>
+            <a href="mailto:Kirkandrew@Gmail.com">Kirkandrew@Gmail.com</a>
+            <span>Valencia City, Bukidnon</span>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> Kirk Andrew R. Ando. Built from scratch with HTML, CSS &amp; JavaScript.</p>
+        <p class="footer-quote mono">“Talk is cheap. Show me the code.”</p>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<!-- Project modal -->
+<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel glass">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close project details">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+        <div class="modal-hero" id="modalHero"></div>
+        <div class="modal-content">
+            <span class="modal-kicker" id="modalKicker"></span>
+            <h3 id="modalTitle"></h3>
+            <p class="modal-desc" id="modalDesc"></p>
+            <h4>Highlights</h4>
+            <ul class="modal-list" id="modalList"></ul>
+            <h4>Stack</h4>
+            <div class="project-tags" id="modalStack"></div>
+            <div class="modal-meta" id="modalMeta"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
